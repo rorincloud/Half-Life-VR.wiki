@@ -1,0 +1,1 @@
+I've created VR models for the weapons.  Rorin, if you'ld like to use them with your release could you add me as contributor or PM me on reddit (I PMed you).  I'd put this somewhere else, but you didn't leave any way to contact you.  Oh, I if you add me as a contributor I get the flashlight working.
